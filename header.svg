@@ -9,7 +9,7 @@
 <text x="92" y="55" fill="#DDE9D3" font-size="12" letter-spacing="2">THE ENGINEERING NOTEBOOK</text>
 <circle cx="813" cy="51" r="4" fill="#C2E8B3" class="dot"/><text x="827" y="55" fill="#BAC9BE" font-size="11" letter-spacing="1">LEARNING IN PUBLIC</text>
 <text x="40" y="139" fill="#B9CABB" font-size="13" letter-spacing="3">HELLO, I'M</text>
-<text x="34" y="236" fill="#F1F0DE" font-family="Georgia,serif" font-size="105" letter-spacing="-4">Rajiv Jha.</text>
+<text x="34" y="236" fill="#F1F0DE" font-family="Georgia,serif" font-size="105" letter-spacing="-4">Ansh Jaiswal.</text>
 <text x="40" y="288" fill="#E2E7D8" font-size="28">Software builder. ML learner.</text>
 <text x="40" y="329" fill="#A4BAAC" font-size="18">Making sense of data. Making things people can use.</text>
 <path d="M40 379H960" stroke="#496053" stroke-opacity=".65"/>
