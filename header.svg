@@ -5,7 +5,7 @@
 <ellipse cx="806" cy="208" rx="240" ry="245" fill="url(#halo)"/>
 <g stroke="#A4C5B3" opacity=".08"><path d="M650 0V390M730 0V390M810 0V390M890 0V390M970 0V390M620 50H1000M620 130H1000M620 210H1000M620 290H1000M620 370H1000"/></g>
 <g font-family="Arial,Helvetica,sans-serif">
-<rect x="40" y="32" width="37" height="37" rx="10" fill="#DDE9D3"/><text x="58.5" y="57" text-anchor="middle" fill="#16362C" font-size="18" font-weight="700">rj.</text>
+<rect x="40" y="32" width="37" height="37" rx="10" fill="#DDE9D3"/><text x="58.5" y="57" text-anchor="middle" fill="#16362C" font-size="18" font-weight="700">aj.</text>
 <text x="92" y="55" fill="#DDE9D3" font-size="12" letter-spacing="2">THE ENGINEERING NOTEBOOK</text>
 <circle cx="813" cy="51" r="4" fill="#C2E8B3" class="dot"/><text x="827" y="55" fill="#BAC9BE" font-size="11" letter-spacing="1">LEARNING IN PUBLIC</text>
 <text x="40" y="139" fill="#B9CABB" font-size="13" letter-spacing="3">HELLO, I'M</text>
