@@ -1,6 +1,10 @@
 <!-- Repository-owned SVG artwork. Header animation includes prefers-reduced-motion support. -->
 <a href="https://my-portfolio-seven-murex-99.vercel.app/">
-  <img src="./assets/profile-header.svg" width="100%" alt="Ansh Jaiswal — Full-Stack Builder & AI/ML Learner based in Mumbai, India. B.Tech CE 2029. Two-time hackathon finalist." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
+    <img src="./assets/profile-header-light.svg" width="100%" alt="Ansh Jaiswal — Full-Stack Builder & AI/ML Learner based in Mumbai, India. B.Tech CE 2029. Two-time hackathon finalist." />
+  </picture>
 </a>
 
 <p align="center">
@@ -37,7 +41,11 @@ I care about how every layer connects: clean data pipelines, evaluated models, r
 <br />
 
 <a href="https://truva.vercel.app">
-  <img src="./assets/project-truva.svg" width="100%" alt="TRUVA — AI-Powered Legal Metrology & Fair-Commerce Enforcement Platform" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-truva.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-truva-light.svg" />
+    <img src="./assets/project-truva-light.svg" width="100%" alt="TRUVA — AI-Powered Legal Metrology & Fair-Commerce Enforcement Platform" />
+  </picture>
 </a>
 
 <details>
@@ -53,7 +61,11 @@ Built around the **Legal Metrology (Packaged Commodities) Rules, 2011** for Smar
 <br />
 
 <a href="https://team-hashing.vercel.app">
-  <img src="./assets/project-meridian.svg" width="100%" alt="MERIDIAN — 3D Campus Identity & Cursor-Guided Wayfinding" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-meridian.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-meridian-light.svg" />
+    <img src="./assets/project-meridian-light.svg" width="100%" alt="MERIDIAN — 3D Campus Identity & Cursor-Guided Wayfinding" />
+  </picture>
 </a>
 
 <details>
@@ -69,7 +81,11 @@ Built by **TeamHashing** for **QUASAR 5.0 (PS05: Design &amp; Branding)**—an i
 <br />
 
 <a href="https://find-teammates.vercel.app">
-  <img src="./assets/project-collabnest.svg" width="100%" alt="CollabNest — AI Developer Matching & Hackathon Resource Hub" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-collabnest.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-collabnest-light.svg" />
+    <img src="./assets/project-collabnest-light.svg" width="100%" alt="CollabNest — AI Developer Matching & Hackathon Resource Hub" />
+  </picture>
 </a>
 
 <details>
@@ -85,7 +101,11 @@ Connects student developers, designers, and hackathon builders through AI skill 
 <br />
 
 <a href="https://gram-voice-ai.vercel.app">
-  <img src="./assets/project-gramvoice.svg" width="100%" alt="GramVoice AI — Regional Voice AI for Rural Entrepreneurs" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-gramvoice.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-gramvoice-light.svg" />
+    <img src="./assets/project-gramvoice-light.svg" width="100%" alt="GramVoice AI — Regional Voice AI for Rural Entrepreneurs" />
+  </picture>
 </a>
 
 <details>
@@ -199,7 +219,11 @@ I'm focusing on understanding *why* a preprocessing step changes model metrics a
 <br />
 
 <a href="https://leetcode.com/u/anshjaiswal2911/">
-  <img src="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=dark&amp;font=Inter&amp;ext=activity" width="480" alt="Live LeetCode activity card for anshjaiswal2911" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=dark&amp;font=Inter&amp;ext=activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=light&amp;font=Inter&amp;ext=activity" />
+    <img src="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=light&amp;font=Inter&amp;ext=activity" width="480" alt="Live LeetCode activity card for anshjaiswal2911" />
+  </picture>
 </a>
 
 [LeetCode profile →](https://leetcode.com/u/anshjaiswal2911/) · [All 34+ repositories →](https://github.com/anshjaiswal2911-tech?tab=repositories)
