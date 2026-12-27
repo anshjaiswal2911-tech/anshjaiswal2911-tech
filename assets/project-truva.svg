@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title">
+  <title id="title">TRUVA — AI-Powered Legal Metrology &amp; Fair-Commerce Platform</title>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="0.88" cy="0.5" r="0.38">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="210" rx="16" fill="url(#cardBg)"/>
+  <rect width="1000" height="210" rx="16" fill="url(#accentGlow)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="208.5" rx="15.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="28" width="4" height="154" rx="2" fill="#38BDF8"/>
+
+  <!-- Left Content -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="34" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.4" fill="#38BDF8">01 // GOVTECH AI · SIH 2026</text>
+    <text x="34" y="94" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">TRUVA</text>
+    <text x="34" y="128" font-size="16.5" fill="#94A3B8">AI OCR label auditing, shrinkflation checks &amp; SHA-256 compliance dossiers.</text>
+
+    <!-- Stack Pills -->
+    <g transform="translate(34, 150)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#CBD5E1">
+      <rect x="0" y="0" width="84" height="26" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="42" y="17" text-anchor="middle">React 19</text>
+
+      <rect x="94" y="0" width="96" height="26" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="142" y="17" text-anchor="middle">TypeScript</text>
+
+      <rect x="200" y="0" width="78" height="26" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="239" y="17" text-anchor="middle">FastAPI</text>
+
+      <rect x="288" y="0" width="106" height="26" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="341" y="17" text-anchor="middle">Python OCR</text>
+
+      <rect x="404" y="0" width="90" height="26" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="449" y="17" text-anchor="middle">Supabase</text>
+    </g>
+  </g>
+
+  <!-- Right Vector Graphic: OCR Scan Frame + Verified Shield -->
+  <g transform="translate(760, 30)">
+    <rect x="0" y="0" width="204" height="150" rx="12" fill="#070B14" stroke="#1E293B"/>
+    <!-- Scanner Corners -->
+    <path d="M 24 36 V 22 H 38 M 166 22 H 180 V 36 M 24 114 V 128 H 38 M 166 128 H 180 V 114" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <!-- Scan Lines -->
+    <rect x="42" y="42" width="76" height="8" rx="4" fill="#1E293B"/>
+    <rect x="42" y="58" width="112" height="6" rx="3" fill="#1E293B"/>
+    <rect x="42" y="72" width="60" height="6" rx="3" fill="#1E293B"/>
+    <line x1="30" y1="88" x2="174" y2="88" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.75"/>
+    <!-- Verified Hash Pill -->
+    <rect x="42" y="100" width="120" height="22" rx="6" fill="#0F2922" stroke="#34D399" stroke-opacity="0.6"/>
+    <circle cx="55" cy="111" r="3.5" fill="#34D399"/>
+    <text x="65" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#34D399">RULE 6(1) PASS</text>
+  </g>
+</svg>

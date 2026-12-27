@@ -1,115 +1,174 @@
-<img src="./header.svg" width="100%" alt="Ansh Jaiswal, ML learner and full-stack builder" />
+<!-- Repository-owned SVG artwork. Header animation includes prefers-reduced-motion support. -->
+<a href="https://my-portfolio-seven-murex-99.vercel.app/">
+  <img src="./assets/profile-header.svg" width="100%" alt="Ansh Jaiswal — Full-Stack Builder & AI/ML Learner based in Mumbai, India. B.Tech CE 2029. Two-time hackathon finalist." />
+</a>
 
 <p align="center">
-<a href="https://my-portfolio-seven-murex-99.vercel.app/"><b>Portfolio</b></a> &nbsp;/&nbsp;
-<a href="https://linkedin.com/in/ansh-jaiswal-4bb5243a2"><b>LinkedIn</b></a> &nbsp;/&nbsp;
-<a href="https://leetcode.com/u/anshjaiswal2911/"><b>LeetCode</b></a> &nbsp;/&nbsp;
-<a href="https://x.com/AnshJaiswa62344"><b>X</b></a> &nbsp;/&nbsp;
-<a href="https://instagram.com/anshcreation.32"><b>Instagram</b></a> &nbsp;/&nbsp;
-<a href="mailto:anshjaiswal2911@gmail.com"><b>Email</b></a>
+  <a href="https://my-portfolio-seven-murex-99.vercel.app/"><b>PORTFOLIO ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/ansh-jaiswal-4bb5243a2"><b>LINKEDIN ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/anshjaiswal2911/"><b>LEETCODE ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://x.com/AnshJaiswa62344"><b>X ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://instagram.com/anshcreation.32"><b>INSTAGRAM ↗</b></a> &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="mailto:anshjaiswal2911@gmail.com"><b>EMAIL ↗</b></a>
 </p>
 
-### Learning how machines learn, by building things
+<br />
 
-I'm a **B.Tech Computer Engineering** student and an **ML learner**. I build full-stack web apps, experiment with multi-agent AI, and practise DSA in **Java**. I'm open to open-source work, hackathons and AI projects.
+### `whoami` — Building full-stack systems, learning how machines learn.
 
+I'm a **B.Tech Computer Engineering** student in **Mumbai** working toward **AI/ML engineering**. I build full-stack web apps, explore data and machine learning with **Python**, and sharpen problem solving with **DSA in Java**.
+
+I care about how every layer connects: clean data pipelines, evaluated models, resilient APIs, and interfaces people actually enjoy using. Most of my learning happens in public—shipping hackathon builds, debugging edge cases, and turning ideas into working code.
+
+<p>
+  <a href="#selected-work">Selected work ↓</a> &nbsp;·&nbsp;
+  <a href="#currently">Learning log ↓</a> &nbsp;·&nbsp;
+  <a href="#toolkit">Tech stack ↓</a> &nbsp;·&nbsp;
+  <a href="#credentials">Credentials ↓</a> &nbsp;·&nbsp;
+  <a href="#practice">Coding practice ↓</a>
+</p>
+
+<br />
+
+<a id="selected-work"></a>
 ## Selected work
+<sub>Flagship hackathon and full-stack builds. Click any card for the live app; expand the engineering notes below each build.</sub>
 
-<a href="https://truva.vercel.app"><img src="./card-truva.svg" width="100%" alt="TRUVA: Legal metrology and fair-commerce AI platform" /></a>
+<br />
+
+<a href="https://truva.vercel.app">
+  <img src="./assets/project-truva.svg" width="100%" alt="TRUVA — AI-Powered Legal Metrology & Fair-Commerce Enforcement Platform" />
+</a>
 
 <details>
-<summary><b>The problem and features</b></summary>
+<summary><b>Architecture &amp; compliance pipeline ↴</b></summary>
 
-Built around the Legal Metrology (Packaged Commodities) Rules, 2011. It automates Rule 6(1) compliance audits, flags shrinkflation and creates SHA-256 evidence dossiers and consumer grievances.
+Built around the **Legal Metrology (Packaged Commodities) Rules, 2011** for Smart India Hackathon 2026. Automates Rule 6(1) &amp; 11 label audits via AI OCR, flags shrinkflation anomalies, and generates tamper-evident **SHA-256** enforcement dossiers and consumer grievances.
 
-**Stack:** TypeScript · Python (AI/CV) · React · Capacitor · Supabase · Tailwind CSS
-
-[Live demo](https://truva.vercel.app) · [Source code](https://github.com/anshjaiswal2911-tech/TRUVA-)
+- **Stack:** `React 19` · `TypeScript` · `FastAPI` · `Python (AI/OCR)` · `Supabase` · `Capacitor` · `Tailwind CSS`
+- **Links:** [Live demo →](https://truva.vercel.app) · [Source code →](https://github.com/anshjaiswal2911-tech/TRUVA-)
 
 </details>
 
 <br />
 
-<a href="https://find-teammates.vercel.app"><img src="./card-collabnest.svg" width="100%" alt="CollabNest: AI developer matching and resource hub" /></a>
+<a href="https://team-hashing.vercel.app">
+  <img src="./assets/project-meridian.svg" width="100%" alt="MERIDIAN — 3D Campus Identity & Cursor-Guided Wayfinding" />
+</a>
 
 <details>
-<summary><b>How matching works</b></summary>
+<summary><b>3D routing &amp; X-ray floor cutaway ↴</b></summary>
 
-Connects student developers, designers and hackathon builders through AI skill analysis, compatibility scoring and curated developer resources.
+Built by **TeamHashing** for **QUASAR 5.0 (PS05: Design &amp; Branding)**—an interactive 3D campus identity and cursor/touch-guided wayfinding system for VPPCOE&amp;VA, Sion, Mumbai. Supports multi-floor **From (A) → To (B)** lift navigation, X-Ray indoor cutaway views, and bilingual `EN / मराठी` room plaques.
 
-**Stack:** React · Tailwind CSS · Gemini AI · Node.js · Vercel
-
-[Live demo](https://find-teammates.vercel.app) · [Source code](https://github.com/anshjaiswal2911-tech/find-teammates)
+- **Stack:** `TypeScript` · `React` · `3D Interactive Canvas` · `Tailwind CSS` · `Vercel`
+- **Links:** [Live demo →](https://team-hashing.vercel.app) · [Source code →](https://github.com/anshjaiswal2911-tech/Team-Hashing)
 
 </details>
 
 <br />
 
-<a href="https://gram-voice-ai.vercel.app"><img src="./card-gramvoice.svg" width="100%" alt="GramVoice AI: Voice AI for rural entrepreneurs" /></a>
+<a href="https://find-teammates.vercel.app">
+  <img src="./assets/project-collabnest.svg" width="100%" alt="CollabNest — AI Developer Matching & Hackathon Resource Hub" />
+</a>
 
 <details>
-<summary><b>Voice AI for rural users</b></summary>
+<summary><b>How skill matching works ↴</b></summary>
 
-Entrepreneurs speak in Indian regional languages and get business advice, market insights and government scheme information such as PM Mudra Yojana.
+Connects student developers, designers, and hackathon builders through AI skill analysis, compatibility scoring, and curated engineering resources so teams form around complementary strengths.
 
-**Stack:** React · Node.js · Express · Gemini AI · Web Speech API · Tailwind CSS
-
-[Live demo](https://gram-voice-ai.vercel.app) · [Source code](https://github.com/anshjaiswal2911-tech/GramVoice-Ai)
+- **Stack:** `TypeScript` · `React` · `Gemini AI` · `Node.js` · `Tailwind CSS` · `Vercel`
+- **Links:** [Live demo →](https://find-teammates.vercel.app) · [Source code →](https://github.com/anshjaiswal2911-tech/find-teammates)
 
 </details>
 
 <br />
 
-<a href="https://taskflow-dashboard-kohl.vercel.app"><img src="./card-taskflow.svg" width="100%" alt="TaskFlow Pro: Workflow and task management dashboard" /></a>
+<a href="https://gram-voice-ai.vercel.app">
+  <img src="./assets/project-gramvoice.svg" width="100%" alt="GramVoice AI — Regional Voice AI for Rural Entrepreneurs" />
+</a>
 
 <details>
-<summary><b>Inside the dashboard</b></summary>
+<summary><b>Voice-first regional AI workflow ↴</b></summary>
 
-Task status analytics, priority categories, dark and light themes, search filters and local persistence.
+Enables rural entrepreneurs to speak in Indian regional languages and receive structured business advice, local market insights, and government scheme guidance such as **PM Mudra Yojana**.
 
-**Stack:** React · TypeScript · Tailwind CSS · Lucide Icons · Vercel
-
-[Live demo](https://taskflow-dashboard-kohl.vercel.app) · [Source code](https://github.com/anshjaiswal2911-tech/taskflow-dashboard)
+- **Stack:** `TypeScript` · `React` · `Node.js` · `Express` · `Gemini AI` · `Web Speech API` · `Tailwind CSS`
+- **Links:** [Live demo →](https://gram-voice-ai.vercel.app) · [Source code →](https://github.com/anshjaiswal2911-tech/GramVoice-Ai)
 
 </details>
 
 <br />
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>Archive / More shipped builds (10 repositories) ↴</b></summary>
 
-- [**CodeVariant**](https://github.com/anshjaiswal2911-tech/Team-Hashing-CodeVariant): collaborative engineering canvas
-- [**AUTC**](https://github.com/anshjaiswal2911-tech/The-Ai-Universal-Task-C-companion): multi-agent task companion
-- [**3D Cosmic Portfolio**](https://github.com/anshjaiswal2911-tech/My-Portfolio): Interactive portfolio with Supabase inquiries
-- [**PGT Global Network**](https://github.com/anshjaiswal2911-tech/PGT_Global_Network_GSSoC): Open-source collaboration platform (GSSoC)
-- [**MedConnect**](https://github.com/anshjaiswal2911-tech/med-connect-website): Healthcare portal with appointments and records
-- [**LEX Shield**](https://github.com/anshjaiswal2911-tech/LEX-SHIELD-WEBSITE): AI-assisted legal literacy platform
-- [**SmartQueue India**](https://github.com/anshjaiswal2911-tech/smartqueue-india-website): Queue and wait-time management
-- [**MindVerse**](https://github.com/anshjaiswal2911-tech/mindVerse-website): Mental wellness resources and mood tracker
-- [**Smart Traffic Management**](https://smart-trafic.vercel.app/): traffic flow optimisation
+| Build | Focus | Links |
+| :--- | :--- | :--- |
+| **3D Cosmic Portfolio** | Custom HTML5 particle canvas, Framer Motion scroll-stacking, Supabase RLS + EmailJS | [Live](https://my-portfolio-seven-murex-99.vercel.app/) · [Repo](https://github.com/anshjaiswal2911-tech/My-Portfolio) |
+| **TaskFlow Pro** | Task status analytics, priority filters, dark/light themes, local persistence | [Live](https://taskflow-dashboard-kohl.vercel.app) · [Repo](https://github.com/anshjaiswal2911-tech/taskflow-dashboard) |
+| **CodeVariant** | Collaborative engineering canvas by TeamHashing | [Live](https://team-hashing-code-variant.vercel.app) · [Repo](https://github.com/anshjaiswal2911-tech/Team-Hashing-CodeVariant) |
+| **AUTC** | Multi-agent AI task companion (6 specialized agents + central orchestrator) | [Repo](https://github.com/anshjaiswal2911-tech/The-Ai-Universal-Task-C-ompanion) |
+| **PGT Global Network** | Open-source collaboration platform built during GSSoC | [Repo](https://github.com/anshjaiswal2911-tech/PGT_Global_Network_GSSoC) |
+| **MedConnect** | Healthcare portal with appointment scheduling &amp; patient records | [Repo](https://github.com/anshjaiswal2911-tech/med-connect-website) |
+| **LEX Shield** | AI-assisted legal literacy web platform | [Repo](https://github.com/anshjaiswal2911-tech/LEX-SHIELD-WEBSITE) |
+| **SmartQueue India** | Real-time queue and wait-time management system | [Repo](https://github.com/anshjaiswal2911-tech/smartqueue-india-website) |
+| **MindVerse** | Mental wellness resources and mood tracking app | [Repo](https://github.com/anshjaiswal2911-tech/mindVerse-website) |
+| **Smart Traffic** | Traffic flow optimization prototype | [Live](https://smart-trafic.vercel.app/) · [Repo](https://github.com/anshjaiswal2911-tech/smart-trafic) |
 
 </details>
 
-## Currently
+<br />
 
-| Focus | In practice |
+<a id="currently"></a>
+## Currently, at my desk
+
+| Track | What I'm practising right now |
 | :--- | :--- |
-| **Machine learning** | Learning ML with Python |
-| **Problem solving** | DSA in Java on LeetCode |
-| **AI systems** | Multi-agent pipelines with Gemini API |
-| **Systems** | Distributed systems, cloud, microservices, system design |
+| **Machine Learning** | CampusX curriculum — exploratory data analysis (EDA), preprocessing, feature engineering, and model evaluation. |
+| **Problem Solving** | DSA in **Java** on LeetCode — comparing approaches, analyzing time/space complexity, and testing edge cases. |
+| **Backend &amp; Systems** | **SQL**, FastAPI &amp; Express API design, PostgreSQL/Supabase schemas, and multi-agent Gemini AI pipelines. |
+| **Architecture** | Distributed systems fundamentals, cloud deployment, microservices, and clean system design. |
 
-## Toolkit
+<details>
+<summary><b>Lab notes / Experiment log: Sonar classification &amp; evaluation ↴</b></summary>
 
-**Languages:** Java · Python · TypeScript · JavaScript · C · C++ · HTML · CSS  
-**ML and AI:** TensorFlow · Gemini API  
-**Frontend:** React · Next.js · Vite · Tailwind CSS · Redux · Bootstrap  
-**Backend and data:** Node.js · Express · FastAPI · MongoDB · MySQL · PostgreSQL · Supabase · Firebase  
-**Tools:** Docker · Git · GitHub · Linux · Postman · Figma · VS Code · Vercel
+```text
+experiment: rock-vs-mine-classification
+steps:      scaling -> power transformations -> outlier capping
+next:       k-fold cross-validation to verify gains beyond a single train/test split
+```
 
-## Certifications
+I'm focusing on understanding *why* a preprocessing step changes model metrics and making sure the evaluation setup genuinely supports the conclusion—before moving deeper into neural networks and MLOps.
 
-| Credential | Issuer (2026) |
+</details>
+
+<br />
+
+<a id="toolkit"></a>
+## Tech stack &amp; toolkit
+
+**Languages** &nbsp;&nbsp;`Python` · `Java` · `TypeScript` · `JavaScript` · `SQL` · `C` · `C++`  
+**Data &amp; ML** &nbsp;&nbsp;`NumPy` · `Pandas` · `Matplotlib` · `scikit-learn` · `TensorFlow` · `Gemini API`  
+**Frontend** &nbsp;&nbsp;`React` · `Next.js` · `Vite` · `Tailwind CSS` · `Redux` · `Framer Motion`  
+**Backend &amp; Data** &nbsp;&nbsp;`FastAPI` · `Node.js` · `Express` · `PostgreSQL` · `MongoDB` · `Supabase` · `Firebase`  
+**Dev &amp; Infra** &nbsp;&nbsp;`Docker` · `Git` · `GitHub` · `Linux` · `Postman` · `Figma` · `Vercel`
+
+<sub>Core stack used across shipped builds and ongoing ML experiments. Actively deepening foundations in statistical ML, backend engineering, and systems design.</sub>
+
+<br />
+
+<a id="credentials"></a>
+## Certifications &amp; community
+
+<details>
+<summary><b>Verified certifications (8) &amp; campus leadership roles (4) ↴</b></summary>
+
+<br />
+
+#### Certifications (2026)
+
+| Credential | Issuer |
 | :--- | :--- |
 | Machine Learning with Python | IBM |
 | Generate Reports with AI Research Agents (Applied Skills) | Microsoft |
@@ -120,17 +179,47 @@ Task status analytics, priority categories, dark and light themes, search filter
 | Software Engineering Job Simulation | JPMorgan Chase (Forage) |
 | Data Analytics Job Simulation | Deloitte Australia (Forage) |
 
-## Community
+#### Community &amp; Open Source
 
-- **E-Cell IIT Bombay** Campus Ambassador: entrepreneurship and tech events
-- **GeeksforGeeks** Campus Mantri: DSA and interview preparation
-- **Microsoft** Associate Ambassador: cloud and AI for students
-- **GirlScript Summer of Code** open-source contributor
+- **E-Cell IIT Bombay** — Campus Ambassador *(entrepreneurship &amp; tech initiatives)*
+- **GeeksforGeeks** — Campus Mantri *(DSA &amp; interview preparation)*
+- **Microsoft** — Associate Ambassador *(cloud &amp; AI for students)*
+- **GirlScript Summer of Code (GSSoC)** — Open-Source Contributor
 
-## Coding practice
+</details>
 
-<a href="https://leetcode.com/u/anshjaiswal2911/"><img src="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=light&amp;ext=activity" width="480" alt="LeetCode activity" /></a>
+<br />
+
+<a id="practice"></a>
+## Coding practice &amp; activity
+
+<details open>
+<summary><b>Live LeetCode activity &amp; debugging philosophy ↴</b></summary>
+
+<br />
+
+<a href="https://leetcode.com/u/anshjaiswal2911/">
+  <img src="https://leetcard.jacoblin.cool/anshjaiswal2911?theme=dark&amp;font=Inter&amp;ext=activity" width="480" alt="Live LeetCode activity card for anshjaiswal2911" />
+</a>
+
+[LeetCode profile →](https://leetcode.com/u/anshjaiswal2911/) · [All 34+ repositories →](https://github.com/anshjaiswal2911-tech?tab=repositories)
+
+I start with a working baseline, use failures to spot knowledge gaps, and keep refactoring after the hackathon demo—because clean engineering happens in the iterations after v1.
+
+<sub>Activity card rendered via a third-party service.</sub>
+
+</details>
+
+<br />
 
 ---
 
-<p align="center"><b>Have an idea?</b> <a href="mailto:anshjaiswal2911@gmail.com">Send me an email</a></p>
+<p align="center">
+  <br />
+  <b>Building something interesting in AI, web systems, or open source?</b><br />
+  Always up for collaborating on hackathons, engineering projects, and ML experiments.
+  <br /><br />
+  <a href="https://linkedin.com/in/ansh-jaiswal-4bb5243a2"><b>Connect on LinkedIn ↗</b></a> &nbsp;·&nbsp; <a href="mailto:anshjaiswal2911@gmail.com">Send an email</a>
+  <br /><br />
+  <sub>ANSH JAISWAL &nbsp;/&nbsp; ENGINEERED WITH CURIOSITY. REFINED IN PRODUCTION.</sub>
+</p>
